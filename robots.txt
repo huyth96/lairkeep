@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://huyth96.github.io/lairkeep/sitemap.xml
